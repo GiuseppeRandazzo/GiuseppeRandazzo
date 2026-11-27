@@ -107,7 +107,7 @@ Ho completato la mia formazione tecnica presso l'**ITS Steve Jobs Academy di Pal
 | **[Vocal_Timer](https://github.com/GiuseppeRandazzo/Vocal_Timer)** | Vocal Timer — Tool per Attori e Doppiatori Applicazione web per la gestione di sessioni di riscaldamento vocale,… | `TypeScript` | 20/10/2026 |
 | **[Casting_Board](https://github.com/GiuseppeRandazzo/Casting_Board)** | Casting Board — Piattaforma di Casting Teatrale Piattaforma web che connette registi e compagnie teatrali con attori e… | `TypeScript` | 23/09/2026 |
 | **[virtual_lis](https://github.com/GiuseppeRandazzo/virtual_lis)** | Sviluppo progetto per un tool che rispetti le regole dell'accessibilità per la pubblica amministrazione | `TypeScript` | 13/06/2026 |
-| **[marco_la_diega_S_R_L](https://github.com/GiuseppeRandazzo/marco_la_diega_S_R_L)** | Repository condivisa durante il tirocinio presso Marco La Diega SRL | — | 28/05/2026 |
+| **[Website_Portfolio](https://github.com/GiuseppeRandazzo/Website_Portfolio)** · [Demo](https://giusepperandazzo.github.io/Website_Portfolio/) | Progetto disponibile su GitHub. | `C++` | 21/05/2026 |
 <!-- AUTO-REPOS:END -->
 
 ---
