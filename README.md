@@ -102,12 +102,12 @@ Ho completato la mia formazione tecnica presso l'**ITS Steve Jobs Academy di Pal
 <!-- AUTO-REPOS:START -->
 | Repository | Descrizione | Linguaggio | Aggiornato |
 | :--- | :--- | :---: | :---: |
+| **[personal_portfolio_3D](https://github.com/GiuseppeRandazzo/personal_portfolio_3D)** · [Demo](https://giuseppe-randazzo-portfolio-3d.vercel.app) | Portfolio personale sviluppato con **Next.js 14** e **Tailwind CSS**. Presenta i miei progetti, le competenze tecniche… | `TypeScript` | 30/12/2026 |
+| **[sito-trekking-boschi](https://github.com/GiuseppeRandazzo/sito-trekking-boschi)** · [Demo](https://wild-sicily-3d.vercel.app) | Piattaforma web per l'escursionismo e il turismo lento. Offre una panoramica interattiva di sentieri e percorsi… | `TypeScript` | 30/12/2026 |
 | **[TrailSync_Ride](https://github.com/GiuseppeRandazzo/TrailSync_Ride)** | Sistema full stack per tour ciclistici auto-guidati. Backend Django REST per parsing GPX, calcolo altimetrico e… | `Python` | 12/11/2026 |
-| **[sito-trekking-boschi](https://github.com/GiuseppeRandazzo/sito-trekking-boschi)** | Piattaforma web per l'escursionismo e il turismo lento. Offre una panoramica interattiva di sentieri e percorsi… | `TypeScript` | 12/11/2026 |
 | **[Vocal_Timer](https://github.com/GiuseppeRandazzo/Vocal_Timer)** | Vocal Timer — Tool per Attori e Doppiatori Applicazione web per la gestione di sessioni di riscaldamento vocale,… | `TypeScript` | 20/10/2026 |
 | **[Casting_Board](https://github.com/GiuseppeRandazzo/Casting_Board)** | Casting Board — Piattaforma di Casting Teatrale Piattaforma web che connette registi e compagnie teatrali con attori e… | `TypeScript` | 23/09/2026 |
 | **[virtual_lis](https://github.com/GiuseppeRandazzo/virtual_lis)** | Sviluppo progetto per un tool che rispetti le regole dell'accessibilità per la pubblica amministrazione | `TypeScript` | 13/06/2026 |
-| **[Website_Portfolio](https://github.com/GiuseppeRandazzo/Website_Portfolio)** · [Demo](https://giusepperandazzo.github.io/Website_Portfolio/) | Progetto disponibile su GitHub. | `C++` | 21/05/2026 |
 <!-- AUTO-REPOS:END -->
 
 ---
