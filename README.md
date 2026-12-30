@@ -76,28 +76,33 @@ Ho completato la mia formazione tecnica presso l'**ITS Steve Jobs Academy di Pal
 
 ### 🧠 Full Stack, Mobile, AI & 3D
 
-| Progetto | Descrizione | Stack Principale |
-| :--- | :--- | :--- |
-| **[🌲 TrailSync Ride](https://github.com/GiuseppeRandazzo/TrailSync_Ride)** | Piattaforma end-to-end per il cicloturismo intelligente: parsing tracce GPX, matching geospaziale dei partner noleggio (Haversine), storytelling tappe con AI e app mobile per la navigazione. | `Python` · `Django REST` · `React Native (Expo)` · `TypeScript` · `OpenAI` |
-| **[🏔️ Wild Sicily · Outdoora](https://github.com/GiuseppeRandazzo/sito-trekking-boschi)** | Piattaforma web & mobile per tour cicloturistici ed escursionistici in Sicilia con canvas 3D interattivo, schede tecniche dei percorsi, navigazione GPS vocale e prenotazioni. | `Next.js 16` · `React 19` · `Three.js` · `Tailwind v4` · `Django 5` · `React Native` |
-| **[🎭 Casting Board](https://github.com/GiuseppeRandazzo/Casting_Board)** | Piattaforma full-stack di casting teatrale con matchmaking semantico AI tra ruoli e attori/doppiatori, generazione locandine, upload provini audio e auth JWT per ruoli. | `Angular 21` · `TypeScript` · `Node.js` · `Express` · `Supabase` · `Groq AI` |
-| **[🎙️ Vocal Timer](https://github.com/GiuseppeRandazzo/Vocal_Timer)** | Suite web per attori, doppiatori e docenti di dizione: timer per riscaldamento vocale da sala doppiaggio, scioglilingua generati in real-time via AI e analisi fonetica del parlato. | `React` · `TypeScript` · `Vite` · `Zustand` · `Tailwind CSS` · `Groq (Llama 3.3)` · `Hugging Face` |
-| **[🤟 Virtuallis (Virtual LIS)](https://github.com/GiuseppeRandazzo/virtual_lis)** | Widget di accessibilità per la Pubblica Amministrazione italiana (Legge Stanca & WCAG 2.1 AA) con avatar 3D animato per la traduzione in Lingua dei Segni Italiana (LIS). | `Next.js` · `TypeScript` · `Three.js` · `React Three Fiber` · `Tailwind CSS v4` |
-
----
-
-### 🌐 Web App Live & Esperimenti
-
-| Progetto | Descrizione | Stack | Live |
+| Progetto | Descrizione | Stack Principale | Live |
 | :--- | :--- | :--- | :---: |
-| **[🎭 Il teatro nella tua Città](https://github.com/GiuseppeRandazzo/Il_teatro_nella_tua_citta)** | Web app responsive per scoprire spettacoli teatrali, filtrarli per città/genere/prezzo e gestire i preferiti. | `Angular 21` · `TypeScript` · `SCSS` | [Demo](https://giusepperandazzo.github.io/Il_teatro_nella_tua_citta/) |
-| **[🚀 Website Portfolio](https://github.com/GiuseppeRandazzo/Website_Portfolio)** | Portfolio sperimentale sviluppato in Flutter Web con animazioni e pipeline CI/CD automatizzata su GitHub Pages. | `Flutter` · `Dart` · `GitHub Actions` | [Demo](https://giusepperandazzo.github.io/Website_Portfolio/) |
-| **[💼 App Personal Portfolio](https://github.com/GiuseppeRandazzo/App_personal_portofolio)** | Vetrina web elegante dedicata ai progetti di Voice Over e Web Development. | `HTML5` · `SCSS` · `JavaScript` | [Demo](https://giusepperandazzo.github.io/App_personal_portofolio/) |
-| **[🎬 Teatro AI](https://github.com/GiuseppeRandazzo/sviluppo_app_teatrale)** | Web app per caricare copioni teatrali e generare anteprime della messa in scena con voci sintetizzate (TTS). | `JavaScript` · `HTML5` · `CSS3` · `TTS` | — |
+| **[🌲 TrailSync Ride](https://github.com/GiuseppeRandazzo/TrailSync_Ride)** | Piattaforma end-to-end per il cicloturismo intelligente: parsing tracce GPX, matching geospaziale dei partner noleggio (Haversine), storytelling tappe con AI e app mobile per la navigazione. | `Python` · `Django REST` · `React Native (Expo)` · `TypeScript` · `OpenAI` | — |
+| **[🏔️ Wild Sicily · Outdoora](https://github.com/GiuseppeRandazzo/sito-trekking-boschi)** | Piattaforma web & mobile per tour cicloturistici ed escursionistici in Sicilia con canvas 3D interattivo, schede tecniche dei percorsi, navigazione GPS vocale e prenotazioni. | `Next.js 16` · `React 19` · `Three.js` · `Tailwind v4` · `Django 5` · `React Native` | [![Live su Vercel](https://img.shields.io/badge/Live-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://wild-sicily-3d.vercel.app) |
+| **[🎭 Casting Board](https://github.com/GiuseppeRandazzo/Casting_Board)** | Piattaforma full-stack di casting teatrale con matchmaking semantico AI tra ruoli e attori/doppiatori, generazione locandine, upload provini audio e auth JWT per ruoli. | `Angular 21` · `TypeScript` · `Node.js` · `Express` · `Supabase` · `Groq AI` | — |
+| **[🎙️ Vocal Timer](https://github.com/GiuseppeRandazzo/Vocal_Timer)** | Suite web per attori, doppiatori e docenti di dizione: timer per riscaldamento vocale da sala doppiaggio, scioglilingua generati in real-time via AI e analisi fonetica del parlato. | `React` · `TypeScript` · `Vite` · `Zustand` · `Tailwind CSS` · `Groq (Llama 3.3)` · `Hugging Face` | — |
+| **[🤟 Virtuallis (Virtual LIS)](https://github.com/GiuseppeRandazzo/virtual_lis)** | Widget di accessibilità per la Pubblica Amministrazione italiana (Legge Stanca & WCAG 2.1 AA) con avatar 3D animato per la traduzione in Lingua dei Segni Italiana (LIS). | `Next.js` · `TypeScript` · `Three.js` · `React Three Fiber` · `Tailwind CSS v4` | — |
 
 ---
 
-### 🕒 Ultimi Repository Aggiornati
+## 🌐 Demo Online
+
+Raccolta dei progetti e degli esperimenti 3D attualmente deployati e navigabili online *(aggiornata automaticamente via GitHub Actions)*.
+
+<!-- AUTO-DEMOS:START -->
+| Progetto | Descrizione | Stack | Demo |
+| :--- | :--- | :--- | :---: |
+| **[🧊 Personal Portfolio 3D](https://github.com/GiuseppeRandazzo/personal_portfolio_3D)** | Portfolio personale interattivo in 3D sviluppato con Next.js e Tailwind CSS per presentare progetti, competenze tecniche e percorso professionale. | `Next.js 14` · `TypeScript` · `3D Web` · `Tailwind CSS` | [![Live su Vercel](https://img.shields.io/badge/Live-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://giuseppe-randazzo-portfolio-3d.vercel.app) |
+| **[🏔️ Wild Sicily · Outdoora](https://github.com/GiuseppeRandazzo/sito-trekking-boschi)** | Piattaforma web interattiva in 3D per escursionismo e cicloturismo in Sicilia, con panoramica dei sentieri e schede tecniche dei percorsi. | `Next.js 16` · `React 19` · `Three.js` · `Tailwind v4` | [![Live su Vercel](https://img.shields.io/badge/Live-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://wild-sicily-3d.vercel.app) |
+| **[🚀 Website Portfolio](https://github.com/GiuseppeRandazzo/Website_Portfolio)** | Portfolio sperimentale sviluppato in Flutter Web con animazioni e pipeline CI/CD automatizzata su GitHub Pages. | `Flutter` · `Dart` · `GitHub Actions` | [![Live su GitHub Pages](https://img.shields.io/badge/Live-GitHub%20Pages-181717?style=flat-square&logo=github&logoColor=white)](https://giusepperandazzo.github.io/Website_Portfolio/) |
+| **[🎭 Il teatro nella tua Città](https://github.com/GiuseppeRandazzo/Il_teatro_nella_tua_citta)** | Web app responsive per scoprire spettacoli teatrali, filtrarli per città/genere/prezzo e gestire i preferiti. | `Angular 21` · `TypeScript` · `SCSS` | [![Live su GitHub Pages](https://img.shields.io/badge/Live-GitHub%20Pages-181717?style=flat-square&logo=github&logoColor=white)](https://giusepperandazzo.github.io/Il_teatro_nella_tua_citta/) |
+| **[💼 App Personal Portfolio](https://github.com/GiuseppeRandazzo/App_personal_portofolio)** | Vetrina web elegante dedicata ai progetti di Voice Over e Web Development. | `HTML5` · `SCSS` · `JavaScript` | [![Live su GitHub Pages](https://img.shields.io/badge/Live-GitHub%20Pages-181717?style=flat-square&logo=github&logoColor=white)](https://giusepperandazzo.github.io/App_personal_portofolio/) |
+<!-- AUTO-DEMOS:END -->
+
+---
+
+## 🕒 Ultimi Repository Aggiornati
 
 <!-- AUTO-REPOS:START -->
 | Repository | Descrizione | Linguaggio | Aggiornato |
@@ -113,12 +118,13 @@ Ho completato la mia formazione tecnica presso l'**ITS Steve Jobs Academy di Pal
 ---
 
 <details>
-<summary><strong>📚 Altri Progetti Backend & Percorso ITS Steve Jobs Academy</strong></summary>
+<summary><strong>📚 Altri Progetti, Esperimenti & Percorso ITS Steve Jobs Academy</strong></summary>
 
 <br />
 
 | Progetto | Descrizione | Stack |
 | :--- | :--- | :--- |
+| **[🎬 Teatro AI](https://github.com/GiuseppeRandazzo/sviluppo_app_teatrale)** | Web app per caricare copioni teatrali e generare anteprime della messa in scena con voci sintetizzate (TTS). | `JavaScript` · `HTML5` · `CSS3` · `TTS` |
 | **[🔌 Backend GraphQL · Il Teatro](https://github.com/GiuseppeRandazzo/progetto_finale_web_backend_its)** | Progetto finale ITS Web Backend: API GraphQL completa (Query & Mutation) con autenticazione e persistenza dati su MySQL integrata con client Angular. | `Node.js` · `GraphQL` · `MySQL` · `Angular` |
 | **[🔐 App JWT Auth](https://github.com/GiuseppeRandazzo/app_JWT)** | Applicazione backend con autenticazione basata su JSON Web Token, hashing password e connessione a database relazionale. | `Node.js` · `Express` · `JWT` · `MySQL` |
 | **[🛒 Esercizio GraphQL](https://github.com/GiuseppeRandazzo/Esercizio_GraphQL)** | Gestione prodotti e-commerce con API GraphQL, resolver custom e database MySQL. | `Node.js` · `GraphQL` · `MySQL` |

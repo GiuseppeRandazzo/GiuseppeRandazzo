@@ -1,0 +1,30 @@
+{
+  "overrides": {
+    "personal_portfolio_3D": {
+      "title": "🧊 Personal Portfolio 3D",
+      "description": "Portfolio personale interattivo in 3D sviluppato con Next.js e Tailwind CSS per presentare progetti, competenze tecniche e percorso professionale.",
+      "stack": ["Next.js 14", "TypeScript", "3D Web", "Tailwind CSS"]
+    },
+    "sito-trekking-boschi": {
+      "title": "🏔️ Wild Sicily · Outdoora",
+      "description": "Piattaforma web interattiva in 3D per escursionismo e cicloturismo in Sicilia, con panoramica dei sentieri e schede tecniche dei percorsi.",
+      "stack": ["Next.js 16", "React 19", "Three.js", "Tailwind v4"]
+    },
+    "Il_teatro_nella_tua_citta": {
+      "title": "🎭 Il teatro nella tua Città",
+      "description": "Web app responsive per scoprire spettacoli teatrali, filtrarli per città/genere/prezzo e gestire i preferiti.",
+      "stack": ["Angular 21", "TypeScript", "SCSS"]
+    },
+    "Website_Portfolio": {
+      "title": "🚀 Website Portfolio",
+      "description": "Portfolio sperimentale sviluppato in Flutter Web con animazioni e pipeline CI/CD automatizzata su GitHub Pages.",
+      "stack": ["Flutter", "Dart", "GitHub Actions"]
+    },
+    "App_personal_portofolio": {
+      "title": "💼 App Personal Portfolio",
+      "description": "Vetrina web elegante dedicata ai progetti di Voice Over e Web Development.",
+      "stack": ["HTML5", "SCSS", "JavaScript"]
+    }
+  },
+  "extra": []
+}
